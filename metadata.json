@@ -1,0 +1,6 @@
+{
+  "name": "Kovale Academy",
+  "description": "Professional online course platform with student learning portal, Razorpay checkout verification, REST API, and admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
